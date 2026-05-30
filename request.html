@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Blood Request Form</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #ff4b5c, #ff9a8b, #ffdd95);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0;
+        }
+
+        .container{
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            width: 300px;
+            box-shadow: 0px 5px 15px rgba(0,0,0,0.3);
+        }
+
+        h2{
+            text-align: center;
+            color: #ff4b5c;
+        }
+
+        label{
+            font-weight: bold;
+            color: #333;
+        }
+
+        input{
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+        }
+
+        button{
+            width: 100%;
+            padding: 10px;
+            background: linear-gradient(to right, #ff4b5c, #ff9a8b);
+            border: none;
+            color: white;
+            font-size: 16px;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        button:hover{
+            background: linear-gradient(to right, #ff9a8b, #ff4b5c);
+        }
+
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Blood Request</h2>
+
+    <form>
+
+        <label>Patient Name</label>
+        <input type="text" required>
+
+        <label>Blood Group Needed</label>
+        <input type="text" required>
+
+        <label>Hospital Name</label>
+        <input type="text" required>
+
+        <label>Contact Number</label>
+        <input type="tel" required>
+
+        <button type="submit">Submit Request</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
